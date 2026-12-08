@@ -1,0 +1,23 @@
+# Python
+api/.venv/
+.venv/
+__pycache__/
+*.pyc
+api/.env
+api/storage/
+
+# Node
+web/node_modules/
+web/.next/
+web/.env
+web/.env*.local
+web/next-env.d.ts
+web/*.tsbuildinfo
+
+# Logs
+*.log
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
